@@ -3,8 +3,8 @@
 I accept section 9 of the task record.
 
 ## Demo link
-- Public demo (online, no login, noindex, no data collected): see the submission link.
-- Source ZIP: complete static site (index.html, styles.css, app.js, sources.json, build.py, NOTES.md, assets/ with original Bakesy URLs in manifest.json).
+- Public demo (online, no login, noindex, no data collected): https://kpoteiko.github.io/crafty-cookie-2026/ — hosted on GitHub Pages, stays online indefinitely (well past 14 days after the 2027-01-02 deadline).
+- Source ZIP: `crafty-cookie-source.zip` (also at https://kpoteiko.github.io/crafty-cookie-2026/crafty-cookie-source.zip) — complete static site: index.html, styles.css, app.js, sources.json, build.py, NOTES.md, assets/ with original Bakesy URLs in manifest.json.
 
 ## Sources used (all read on 2026-12-31 UTC through normal browser access)
 
